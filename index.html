@@ -76,6 +76,12 @@
     @media(max-width:850px){.about-video{margin:8px auto 0}.about{gap:34px}.about>.about-card{padding:28px 22px}.about-cta h3{font-size:25px}}
     @media(max-width:480px){.about-links{grid-template-columns:1fr}}
     .projects .cards{grid-template-columns:minmax(0,1fr)}
+    /* Foto no topo */
+    .hero-photo{position:relative;z-index:1;margin:0;justify-self:center;width:100%;max-width:560px}
+    .hero-photo img{display:block;width:100%;height:auto;-webkit-mask-image:linear-gradient(90deg,transparent,#000 24%,#000 78%,transparent),linear-gradient(180deg,transparent,#000 14%,#000 68%,transparent 99%);-webkit-mask-composite:source-in;mask-image:linear-gradient(90deg,transparent,#000 24%,#000 78%,transparent),linear-gradient(180deg,transparent,#000 14%,#000 68%,transparent 99%);mask-composite:intersect}
+    @media(min-width:851px){.hero{grid-template-columns:minmax(0,1.1fr) minmax(0,.9fr);column-gap:3%;padding-top:32px}.hero-photo{max-width:min(560px,calc((100svh - 190px) * .76))}.hero h1{font-size:clamp(76px,min(9.5vw,19vh),150px)}}
+    @media(max-width:850px){.hero-photo{order:-1;max-width:420px;margin-bottom:-110px}.hero{padding-top:12px}.hero-content{z-index:2;text-shadow:0 2px 18px #100d19}}
+    @media(max-width:480px){.hero-photo{width:112%;margin-bottom:-88px}.hero{padding-top:4px}}
   </style>
 </head>
 <body>
@@ -95,6 +101,7 @@
         <p class="hero-subtitle">A música transforma momentos em memórias inesquecíveis.</p>
         <div class="actions"><a class="button primary" href="https://wa.me/5517992233212?text=Ol%C3%A1%2C%20Antonio!%20Gostaria%20de%20informa%C3%A7%C3%B5es%20sobre%20contrata%C3%A7%C3%A3o%20para%20um%20evento." target="_blank" rel="noopener noreferrer">Contrate um show ↗</a><a class="button secondary" href="https://www.instagram.com/vocalantoniofreitas/" target="_blank" rel="noopener noreferrer">Ver Instagram ↗</a></div>
       </div>
+      <figure class="hero-photo"><img src="antonio-foto.jpg" width="792" height="1035" alt="Retrato do cantor Antonio Freitas de jaqueta de couro" fetchpriority="high"></figure>
       <a class="scroll-cue" href="#sobre">CONHEÇA O ARTISTA ↓</a>
     </section>
     <section id="sobre" class="section about"><div><p class="eyebrow">A VOZ POR TRÁS DA MÚSICA</p><h2>Uma conexão que <em>vai além do palco.</em></h2><figure class="about-video"><video src="antonio-camera-lenta.mp4" poster="antonio-camera-lenta.jpg" muted loop playsinline preload="none" aria-label="Antonio Freitas cantando ao vivo, em câmera lenta e sem som"></video><button type="button" aria-label="Pausar vídeo">❚❚</button></figure></div><div class="about-card"><p class="about-lead">Antonio Freitas é <strong>cantor e intérprete</strong>, com presença musical em projetos e apresentações.</p><p>Este é seu espaço oficial para compartilhar novidades, trabalhos e informações para contratação.</p><ul class="about-links"><li><a href="#projetos"><small>Projeto</small><span>Banda Match <b aria-hidden="true">→</b></span></a></li><li><a href="#agenda"><small>Agenda</small><span>Ver shows <b aria-hidden="true">→</b></span></a></li></ul><div class="about-cta"><h3>Quer levar música ao seu evento?</h3><p>Entre em contato diretamente para consultar disponibilidade e condições.</p><a class="button primary" href="#contato">Fale com Antonio ↗</a></div></div></section>
