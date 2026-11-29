@@ -12,14 +12,37 @@
     .hero-subtitle{margin-left:auto;margin-right:auto}
     .hero .actions{justify-content:center}
     .hero .scroll-cue{left:0;right:0;text-align:center}
+    /* Cabeçalho */
+    .header{border-bottom:1px solid #f4c77740;box-shadow:0 8px 30px #0006}
+    .brand-mark{border-width:2px;font-weight:600;font-size:19px;background:radial-gradient(circle at 50% 30%,#48215e,#171121);box-shadow:0 0 18px #f4c77733}
+    .brand-text{display:flex;flex-direction:column;line-height:1.15;white-space:nowrap}
+    .brand-text small{font-family:'DM Sans',Arial,sans-serif;font-size:9px;font-weight:700;letter-spacing:3.4px;color:var(--muted);margin-top:3px}
+    .navigation a.nav-cta,.navigation a.nav-cta:hover{background:var(--gold);color:#1b1321;border-radius:999px;font-weight:700;text-align:center}
+    .navigation a.nav-adm{opacity:.6}
+    .navigation a.nav-adm:hover,.navigation a.nav-adm:focus-visible{opacity:1}
+    .navigation a.active{color:var(--gold)}
+    .navigation a:focus-visible,.menu-toggle:focus-visible{outline:2px solid var(--gold);outline-offset:3px}
+    .menu-toggle[aria-expanded="true"]{font-size:0}
+    .menu-toggle[aria-expanded="true"]::after{content:"✕";font-size:26px}
+    @media(min-width:851px){
+      .navigation{align-items:center;gap:clamp(14px,2.2vw,30px);white-space:nowrap}
+      .navigation a:not(.nav-cta):not(.nav-adm){position:relative;padding:8px 0}
+      .navigation a:not(.nav-cta):not(.nav-adm)::after{content:"";position:absolute;left:0;right:0;bottom:0;height:2px;border-radius:2px;background:var(--gold);transform:scaleX(0);transition:transform .2s}
+      .navigation a:not(.nav-cta):not(.nav-adm):hover::after,.navigation a.active::after{transform:scaleX(1)}
+      .navigation a.nav-cta{padding:10px 20px}
+      .navigation a.nav-cta:hover{filter:brightness(1.08)}
+      .navigation a.nav-adm{border-left:1px solid #ffffff33;padding-left:clamp(14px,1.6vw,22px);font-size:12px}
+    }
+    @media(min-width:851px) and (max-width:1060px){.brand-text small{display:none}.brand{font-size:17px}.brand-mark{display:none}.navigation{font-size:13px;gap:13px}.navigation a.nav-cta{padding:8px 14px}.navigation a.nav-adm{padding-left:12px}}
+    @media(max-width:480px){.brand-text small{font-size:8px;letter-spacing:2.4px}}
   </style>
 </head>
 <body>
   <header class="header" id="inicio">
-    <a class="brand" href="#inicio" aria-label="Antonio Freitas - início"><span class="brand-mark">AF</span><span>ANTONIO <strong>FREITAS</strong></span></a>
+    <a class="brand" href="#inicio" aria-label="Antonio Freitas - início"><span class="brand-mark">AF</span><span class="brand-text"><span>ANTONIO <strong>FREITAS</strong></span><small>CANTOR &amp; INTÉRPRETE</small></span></a>
     <button class="menu-toggle" aria-label="Abrir menu" aria-expanded="false" aria-controls="navigation">☰</button>
     <nav id="navigation" class="navigation" aria-label="Menu principal">
-      <a href="#sobre">Sobre</a><a href="#projetos">Projetos</a><a href="#agenda">Agenda</a><a href="#galeria">Galeria</a><a href="#contato">Contato</a><a href="admin.html" aria-label="Acessar painel administrativo">⚙️ ADM</a>
+      <a href="#sobre">Sobre</a><a href="#projetos">Projetos</a><a href="#agenda">Agenda</a><a href="#galeria">Galeria</a><a href="#contato">Contato</a><a class="nav-cta" href="https://wa.me/5517992233212?text=Ol%C3%A1%2C%20Antonio!%20Gostaria%20de%20um%20or%C3%A7amento%20para%20um%20evento." target="_blank" rel="noopener noreferrer">Contrate um show</a><a class="nav-adm" href="admin.html" aria-label="Acessar painel administrativo">⚙️ ADM</a>
     </nav>
   </header>
   <main>
@@ -43,5 +66,22 @@
   <script src="script.js"></script>
   <script type="module" src="agenda.js"></script>
   <script type="module" src="videos.js"></script>
+  <script>
+    (() => {
+      const links = [...document.querySelectorAll('.navigation a[href^="#"]')];
+      const mark = () => {
+        const end = innerHeight + scrollY >= document.documentElement.scrollHeight - 2;
+        let current = '';
+        links.forEach(link => {
+          const section = document.querySelector(link.hash);
+          if (section && section.getBoundingClientRect().top <= innerHeight * 0.4) current = link.hash;
+        });
+        if (end) current = '#contato';
+        links.forEach(link => link.classList.toggle('active', link.hash === current));
+      };
+      addEventListener('scroll', mark, { passive: true });
+      mark();
+    })();
+  </script>
 </body>
 </html>
