@@ -35,6 +35,21 @@
     }
     @media(min-width:851px) and (max-width:1060px){.brand-text small{display:none}.brand{font-size:17px}.brand-mark{display:none}.navigation{font-size:13px;gap:13px}.navigation a.nav-cta{padding:8px 14px}.navigation a.nav-adm{padding-left:12px}}
     @media(max-width:480px){.brand-text small{font-size:8px;letter-spacing:2.4px}}
+    /* Topo */
+    .hero{min-height:calc(100svh - 86px);align-content:center;padding-top:56px;padding-bottom:96px;background:radial-gradient(ellipse 55% 60% at 50% 0%,#5a2a78 0%,transparent 70%),radial-gradient(ellipse 40% 35% at 50% 105%,#f4c77722,transparent 70%),linear-gradient(180deg,#171021,#100d19)}
+    .hero-glow{background:conic-gradient(from 148deg at 12% -8%,transparent,#b77aff26 12deg,transparent 26deg),conic-gradient(from 188deg at 88% -8%,transparent,#f4c7771f 12deg,transparent 26deg)}
+    .hero .eyebrow{display:flex;align-items:center;justify-content:center;gap:14px;margin:0}
+    .hero .eyebrow::before,.hero .eyebrow::after{content:"";width:48px;height:1px;background:var(--gold);opacity:.6}
+    .hero h1{font-size:clamp(76px,min(11vw,19vh),150px);line-height:1;letter-spacing:-1px;margin:20px 0 22px;text-shadow:0 12px 44px #0008}
+    .hero h1 span{background:linear-gradient(180deg,#ffe2aa,#f4c777 45%,#d99a45);-webkit-background-clip:text;background-clip:text;color:transparent;text-shadow:none}
+    .hero-subtitle{max-width:560px;margin-top:0;margin-bottom:0;text-wrap:balance}
+    .hero .button{border-radius:999px;padding:16px 30px}
+    .hero .button.primary{box-shadow:0 10px 34px #f4c77744}
+    .hero .button.secondary{background:#ffffff0a}
+    .hero .button.secondary:hover{border-color:var(--gold);color:var(--gold)}
+    @media(max-width:850px){.hero{min-height:calc(100svh - 72px)}.hero h1{font-size:clamp(64px,15vw,112px)}}
+    @media(max-width:480px){.hero{padding:44px 6% 84px}.hero .eyebrow{font-size:11px;letter-spacing:2.5px;gap:10px}.hero .eyebrow::before,.hero .eyebrow::after{width:24px}.hero h1{font-size:clamp(58px,19vw,86px)}.hero .actions{width:100%}}
+    @media(prefers-reduced-motion:no-preference){.hero-content{animation:hero-in .8s ease-out both}@keyframes hero-in{from{opacity:0;transform:translateY(18px)}}}
   </style>
 </head>
 <body>
