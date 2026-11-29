@@ -83,6 +83,29 @@
     @media(min-width:851px){.hero{grid-template-columns:minmax(0,1.1fr) minmax(0,.9fr);column-gap:3%;padding-top:32px}.hero-photo{max-width:min(560px,calc((100svh - 190px) * .76))}.hero h1{font-size:clamp(76px,min(9.5vw,19vh),150px)}}
     @media(max-width:850px){.hero-photo{order:-1;max-width:420px;margin-bottom:-110px}.hero{padding-top:12px}.hero-content{z-index:2;text-shadow:0 2px 18px #100d19}}
     @media(max-width:480px){.hero-photo{width:112%;margin-bottom:-88px}.hero{padding-top:4px}}
+    /* Contato e rodapé */
+    .contact{background:var(--bg);padding-top:90px;padding-bottom:90px}
+    .contact-card{position:relative;max-width:1040px;margin:0 auto;padding:72px 40px;overflow:hidden;border:1px solid #f4c77740;border-radius:28px;background:radial-gradient(ellipse 70% 80% at 50% 0%,#5a2a78 0%,transparent 70%),radial-gradient(ellipse 45% 50% at 50% 115%,#f4c7772b,transparent 70%),#1c132a;box-shadow:0 30px 80px #0007}
+    .contact-card .eyebrow{display:flex;align-items:center;justify-content:center;gap:14px;margin:0}
+    .contact-card .eyebrow::before,.contact-card .eyebrow::after{content:"";width:44px;height:1px;background:var(--gold);opacity:.6}
+    .contact-card h2{max-width:700px;margin:22px auto 14px;text-wrap:balance}
+    .contact-card .contact-text{margin:0 0 34px;font-size:18px;text-wrap:balance}
+    .contact-actions{display:flex;flex-wrap:wrap;justify-content:center;gap:14px}
+    .contact-actions .button{display:inline-flex;align-items:center;justify-content:center;gap:10px;padding:16px 28px;border-radius:999px}
+    .contact-actions .primary{box-shadow:0 10px 34px #f4c77744}
+    .contact-actions .secondary:hover{border-color:var(--gold);color:var(--gold)}
+    .contact-actions svg,.footer-social svg{flex:none;width:20px;height:20px;fill:none;stroke:currentColor;stroke-width:1.8;stroke-linecap:round;stroke-linejoin:round}
+    .site-footer{display:block;padding:44px max(5%,calc((100vw - 1260px)/2)) 28px;border-top:1px solid #f4c77733;background:#0c0a13}
+    .footer-top{display:flex;flex-wrap:wrap;align-items:center;justify-content:space-between;gap:24px;padding-bottom:30px;color:var(--text)}
+    .footer-nav{display:flex;flex-wrap:wrap;gap:28px;font-size:14px;font-weight:600}
+    .footer-social{display:flex;gap:12px}
+    .footer-social a{display:grid;place-items:center;width:44px;height:44px;border:1px solid #ffffff33;border-radius:50%;color:var(--gold);transition:border-color .2s,background .2s}
+    .footer-social a:hover{border-color:var(--gold);background:#f4c7771a}
+    .footer-bottom{display:flex;flex-wrap:wrap;justify-content:space-between;gap:12px 24px;padding-top:24px;border-top:1px solid #ffffff17}
+    .footer-credit{color:var(--gold);text-decoration:underline;text-underline-offset:3px}
+    @media(max-width:850px){.contact{padding:64px 5%}.contact-card{padding:52px 22px}}
+    @media(max-width:640px){.footer-top,.footer-bottom{flex-direction:column;align-items:center;text-align:center}.footer-nav{justify-content:center;gap:12px 22px}}
+    @media(max-width:480px){.contact .contact-card{padding-left:16px;padding-right:16px}.contact-card h2{font-size:38px}.contact-actions .button{width:100%;padding:15px 8px;gap:8px;font-size:clamp(11px,3.4vw,14px);white-space:nowrap}.contact-card{padding-left:16px;padding-right:16px}.contact-card .eyebrow{font-size:11px;letter-spacing:2px;gap:10px}.contact-card .eyebrow::before,.contact-card .eyebrow::after{width:20px}}
   </style>
 </head>
 <body>
@@ -108,9 +131,20 @@
     <section id="sobre" class="section about"><div><p class="eyebrow">A VOZ POR TRÁS DA MÚSICA</p><h2>Uma conexão que <em>vai além do palco.</em></h2><figure class="about-video"><video src="antonio-camera-lenta.mp4" poster="antonio-camera-lenta.jpg" muted loop playsinline preload="none" aria-label="Antonio Freitas cantando ao vivo, em câmera lenta e sem som"></video><button type="button" aria-label="Pausar vídeo">❚❚</button></figure></div><div class="about-card"><div class="about-body"><p class="about-lead">Antonio Freitas é <strong>cantor e intérprete</strong>, com presença musical em projetos e apresentações.</p><p>Este é seu espaço oficial para compartilhar novidades, trabalhos e informações para contratação.</p><ul class="about-links"><li><a href="https://www.instagram.com/bandamatchoficial/" target="_blank" rel="noopener noreferrer"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 3a3 3 0 0 0-3 3v5a3 3 0 0 0 6 0V6a3 3 0 0 0-3-3zM5 11a7 7 0 0 0 14 0M12 18v3"/></svg><span><small>Projeto</small>Banda Match</span><b aria-hidden="true">→</b></a></li><li><a href="#agenda"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M5 5h14a1 1 0 0 1 1 1v13a1 1 0 0 1-1 1H5a1 1 0 0 1-1-1V6a1 1 0 0 1 1-1zM4 10h16M8 3v4M16 3v4"/></svg><span><small>Agenda</small>Ver shows</span><b aria-hidden="true">→</b></a></li></ul></div><div class="about-cta"><h3>Quer levar música ao seu evento?</h3><p>Entre em contato diretamente para consultar disponibilidade e condições.</p><a class="button primary" href="https://wa.me/5517992233212?text=Ol%C3%A1%2C%20Antonio!%20Gostaria%20de%20um%20or%C3%A7amento%20para%20um%20evento." target="_blank" rel="noopener noreferrer">Falar no WhatsApp ↗</a></div></div></section>
     <section id="agenda" class="section agenda"><div class="agenda-content"><p class="eyebrow">PRÓXIMAS APRESENTAÇÕES</p><h2>Agenda de <em>shows</em></h2><div id="agenda-dinamica" aria-live="polite"></div><p>Para consultar outras datas e disponibilidade, entre em contato.</p></div></section>
     <section id="galeria" class="section gallery"><div class="section-heading"><p class="eyebrow">MOMENTOS ESPECIAIS</p><h2>Galeria &amp; <em>vídeos</em></h2><p>Em breve, fotos e vídeos oficiais de apresentações. Enquanto isso, acompanhe os conteúdos no Instagram.</p></div><div class="gallery-panel"><span>♪</span><h3>Viva a música de perto</h3><p>Fotos e vídeos serão adicionados aqui.</p><a class="text-link" href="https://www.instagram.com/vocalantoniofreitas/" target="_blank" rel="noopener noreferrer">Acessar Instagram ↗</a></div><div id="galeria-videos" class="video-gallery" aria-live="polite"></div></section>
-    <section id="contato" class="section contact"><p class="eyebrow">VAMOS FAZER ACONTECER?</p><h2>Seu evento merece <em>música ao vivo.</em></h2><p>Entre em contato para shows, eventos e parcerias.</p><a class="button primary" href="https://wa.me/5517992233212?text=Ol%C3%A1%2C%20Antonio!%20Gostaria%20de%20um%20or%C3%A7amento%20para%20um%20evento." target="_blank" rel="noopener noreferrer">Solicitar orçamento pelo WhatsApp ↗</a><p class="contact-social"><a href="https://www.instagram.com/vocalantoniofreitas/" target="_blank" rel="noopener noreferrer">@vocalantoniofreitas ↗</a></p></section>
+    <section id="contato" class="section contact"><div class="contact-card"><p class="eyebrow">VAMOS FAZER ACONTECER?</p><h2>Seu evento merece <em>música ao vivo.</em></h2><p class="contact-text">Entre em contato para shows, eventos e parcerias.</p><div class="contact-actions"><a class="button primary" href="https://wa.me/5517992233212?text=Ol%C3%A1%2C%20Antonio!%20Gostaria%20de%20um%20or%C3%A7amento%20para%20um%20evento." target="_blank" rel="noopener noreferrer"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M21 11.5a8.5 8.5 0 0 1-12.6 7.4L3 21l2.1-5.2A8.5 8.5 0 1 1 21 11.5z"/></svg>Solicitar orçamento pelo WhatsApp ↗</a><a class="button secondary" href="https://www.instagram.com/vocalantoniofreitas/" target="_blank" rel="noopener noreferrer"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M8 3h8a5 5 0 0 1 5 5v8a5 5 0 0 1-5 5H8a5 5 0 0 1-5-5V8a5 5 0 0 1 5-5zM12 8a4 4 0 1 0 0 8 4 4 0 0 0 0-8zM17.5 6.5h.01"/></svg>@vocalantoniofreitas ↗</a></div></div></section>
   </main>
-  <footer><div><span>© <span id="year"></span> Antonio Freitas. Todos os direitos reservados.</span><p style="margin:8px 0 0">Desenvolvido por <a href="https://milanidigital.joaomilani.workers.dev/" target="_blank" rel="noopener noreferrer" style="color:var(--gold);text-decoration:underline;text-underline-offset:3px">Milani Soluções Digitais</a></p></div><a href="#inicio">Voltar ao topo ↑</a></footer>
+  <footer class="site-footer">
+    <div class="footer-top">
+      <a class="brand" href="#inicio" aria-label="Antonio Freitas - início"><span class="brand-mark">AF</span><span class="brand-text"><span>ANTONIO <strong>FREITAS</strong></span><small>CANTOR &amp; INTÉRPRETE</small></span></a>
+      <nav class="footer-nav" aria-label="Menu do rodapé"><a href="#sobre">Sobre</a><a href="#agenda">Agenda</a><a href="#galeria">Galeria</a><a href="#contato">Contato</a></nav>
+      <div class="footer-social"><a href="https://www.instagram.com/vocalantoniofreitas/" target="_blank" rel="noopener noreferrer" aria-label="Instagram de Antonio Freitas"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M8 3h8a5 5 0 0 1 5 5v8a5 5 0 0 1-5 5H8a5 5 0 0 1-5-5V8a5 5 0 0 1 5-5zM12 8a4 4 0 1 0 0 8 4 4 0 0 0 0-8zM17.5 6.5h.01"/></svg></a><a href="https://wa.me/5517992233212?text=Ol%C3%A1%2C%20Antonio!%20Gostaria%20de%20um%20or%C3%A7amento%20para%20um%20evento." target="_blank" rel="noopener noreferrer" aria-label="WhatsApp de Antonio Freitas"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M21 11.5a8.5 8.5 0 0 1-12.6 7.4L3 21l2.1-5.2A8.5 8.5 0 1 1 21 11.5z"/></svg></a></div>
+    </div>
+    <div class="footer-bottom">
+      <span>© <span id="year"></span> Antonio Freitas. Todos os direitos reservados.</span>
+      <span>Desenvolvido por <a class="footer-credit" href="https://milanidigital.joaomilani.workers.dev/" target="_blank" rel="noopener noreferrer">Milani Soluções Digitais</a></span>
+      <a href="#inicio">Voltar ao topo ↑</a>
+    </div>
+  </footer>
   <script src="script.js"></script>
   <script type="module" src="agenda.js"></script>
   <script type="module" src="videos.js"></script>
